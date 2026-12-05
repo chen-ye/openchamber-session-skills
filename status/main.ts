@@ -298,16 +298,15 @@ const buildContextBarElement = (skill: SessionSkillSummary, extraClass?: string)
 const createChevronSvg = (): SVGSVGElement => {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 16 16');
-  svg.setAttribute('fill', 'none');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'currentColor');
   svg.setAttribute('aria-hidden', 'true');
   svg.classList.add('ss-chevron');
   const path = document.createElementNS(ns, 'path');
-  path.setAttribute('d', 'M6 3.75L10.25 8L6 12.25');
-  path.setAttribute('stroke', 'currentColor');
-  path.setAttribute('stroke-width', '1.6');
-  path.setAttribute('stroke-linecap', 'round');
-  path.setAttribute('stroke-linejoin', 'round');
+  path.setAttribute(
+    'd',
+    'M13.1717 12.0007L8.22192 7.05093L9.63614 5.63672L16.0001 12.0007L9.63614 18.3646L8.22192 16.9504L13.1717 12.0007Z',
+  );
   svg.appendChild(path);
   return svg;
 };

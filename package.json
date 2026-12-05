@@ -18,7 +18,7 @@
     },
     "id": "session-skills",
     "name": "Session Skills",
-    "icon": "sparkling",
+    "icon": "book-open",
     "contributes": {
       "service": {
         "entry": "service/main.js",
